@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ping Pong</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu">
+        <h1>🏓 Ping Pong Party! 🏓</h1>
+        <div>
+            <label for="difficulty">🎯 Difficulty:</label>
+            <select id="difficulty">
+                <option value="easy">😊 Easy Peasy</option>
+                <option value="medium">😎 Medium Fun</option>
+                <option value="hard">🔥 Super Hard</option>
+            </select>
+        </div>
+        <div>
+            <label for="gameMode">🎮 Game Mode:</label>
+            <select id="gameMode">
+                <option value="1p">🤖 1 Player</option>
+                <option value="2p">👫 2 Players</option>
+            </select>
+        </div>
+        <button id="startButton">🚀 Start Game!</button>
+    </div>
+    <div class="game-container" id="gameContainer">
+        <div class="background-characters">
+            <div class="character">🐱</div>
+            <div class="character">🐶</div>
+            <div class="character">🦄</div>
+            <div class="character">🌟</div>
+            <div class="character">🎈</div>
+            <div class="character">🦋</div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
